@@ -1,0 +1,22 @@
+{
+  "name": "tester-dodo-bot",
+  "version": "1.0.0",
+  "description": "Beta Tester Bot - Stage 1: Slash command handler for test pipeline",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": [
+    "slack",
+    "bot",
+    "testing",
+    "bolt"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@slack/bolt": "^3.17.1",
+    "dotenv": "^16.3.1"
+  }
+}
